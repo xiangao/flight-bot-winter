@@ -124,6 +124,8 @@ def summary() -> None:
                              f"{r['airline']} [{r['stops_leg1']}{', via ' + r['layover_airport'] if r['layover_airport'] else ''}]")
         lines.append("")
     (BASE / "output" / "summary.txt").write_text("\n".join(lines))
+    from code.page import write_page
+    write_page()
     print("\n".join(lines))
 
 

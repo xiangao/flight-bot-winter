@@ -10,3 +10,6 @@ at 1 (at most one stop each way). 708 searches, about 13 minutes with 4 workers.
 
 Config: `config/search.yaml`. Raw rows: `data/raw_w*.csv`. Merged: `data/results.csv`.
 Summary: `output/summary.txt`. First run: 2026-12-24.
+
+Price page: https://xiangao.github.io/flight-bot-winter/ (`site/index.html`, built by
+`code/page.py` from `data/results.csv`; `.github/workflows/pages.yml` deploys `site/` on push).
