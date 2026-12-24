@@ -1,0 +1,51 @@
+BOS <-> China round trips, depart 2027-01-01 - 2027-02-28, stay [14, 21] days. Tasks: 708/708 {'ok': 524, 'empty': 184, 'error': 0}
+
+== Nonstop both ways ==
+HKG: min $1,434, median $1,524, 118 priced date pairs; 49 tie at min
+   $ 1,434  2027-01-07 -> 2027-01-28 (21d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-12 -> 2027-01-26 (14d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-12 -> 2027-02-02 (21d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-18 -> 2027-02-08 (21d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-18 -> 2027-02-01 (14d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-19 -> 2027-02-02 (14d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-19 -> 2027-02-09 (21d)  Cathay Pacific [Nonstop]
+   $ 1,434  2027-01-20 -> 2027-02-03 (14d)  Cathay Pacific [Nonstop]
+PEK: min $1,329, median $1,504, 52 priced date pairs; 3 tie at min
+   $ 1,329  2027-01-24 -> 2027-02-07 (14d)  Hainan [Nonstop]
+   $ 1,329  2027-01-27 -> 2027-02-17 (21d)  Hainan [Nonstop]
+   $ 1,329  2027-01-27 -> 2027-02-10 (14d)  Hainan [Nonstop]
+   $ 1,344  2027-01-13 -> 2027-01-27 (14d)  Hainan [Nonstop]
+   $ 1,344  2027-01-13 -> 2027-02-03 (21d)  Hainan [Nonstop]
+   $ 1,344  2027-01-20 -> 2027-02-03 (14d)  Hainan [Nonstop]
+   $ 1,344  2027-01-20 -> 2027-02-10 (21d)  Hainan [Nonstop]
+   $ 1,404  2027-01-01 -> 2027-01-15 (14d)  Hainan [Nonstop]
+PVG: no fares
+
+== At most 1 stop each way ==
+HKG: min $1,068, median $1,125, 118 priced date pairs; 40 tie at min
+   $ 1,068  2027-01-18 -> 2027-02-08 (21d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-18 -> 2027-02-01 (14d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-19 -> 2027-02-02 (14d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-19 -> 2027-02-09 (21d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-20 -> 2027-02-10 (21d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-20 -> 2027-02-03 (14d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-25 -> 2027-02-08 (14d)  Korean Air [1 stop, via Incheon International Airport]
+   $ 1,068  2027-01-25 -> 2027-02-15 (21d)  Korean Air [1 stop, via Incheon International Airport]
+PEK: min $971, median $1,018, 118 priced date pairs; 4 tie at min
+   $   971  2027-02-03 -> 2027-02-17 (14d)  Korean Air [1 stop]
+   $   971  2027-02-03 -> 2027-02-24 (21d)  Korean Air [1 stop]
+   $   971  2027-02-10 -> 2027-03-03 (21d)  Korean Air [1 stop, via Incheon International Airport]
+   $   971  2027-02-22 -> 2027-03-15 (21d)  Korean Air [1 stop, via Incheon International Airport]
+   $   994  2027-01-07 -> 2027-01-28 (21d)  United [1 stop, via Los Angeles International Airport]
+   $   994  2027-01-14 -> 2027-01-28 (14d)  United [1 stop, via Los Angeles International Airport]
+   $   994  2027-01-14 -> 2027-02-04 (21d)  United [1 stop, via Los Angeles International Airport]
+   $   994  2027-01-21 -> 2027-02-04 (14d)  United [1 stop, via Los Angeles International Airport]
+PVG: min $904, median $1,008, 118 priced date pairs; 3 tie at min
+   $   904  2027-02-05 -> 2027-02-19 (14d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   904  2027-02-05 -> 2027-02-26 (21d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   904  2027-02-07 -> 2027-02-28 (21d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   939  2027-02-07 -> 2027-02-21 (14d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   964  2027-02-24 -> 2027-03-10 (14d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   964  2027-02-24 -> 2027-03-17 (21d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   964  2027-02-28 -> 2027-03-21 (21d)  Hainan [1 stop, via Beijing Capital International Airport]
+   $   964  2027-02-28 -> 2027-03-14 (14d)  Hainan [1 stop, via Beijing Capital International Airport]

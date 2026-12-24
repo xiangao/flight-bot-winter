@@ -1,0 +1,15 @@
+# One-time winter search (set up 2026-12-24).
+# Round trips BOS <-> HKG / PEK / PVG, depart every day Jan 1 - Feb 28 2027,
+# stay 14 or 21 days. Each (destination, departure, stay) is searched twice:
+#   max_stops 0 -> nonstop in both directions (per-leg filter sent to Google)
+#   max_stops 1 -> at most one stop in each direction
+origin: BOS
+destinations: [HKG, PEK, PVG]
+depart_start: "2027-01-01"
+depart_end: "2027-02-28"
+stays: [14, 21]
+max_stops: [0, 1]
+cabin: economy
+adults: 1
+workers: 4
+excluded_airlines: ["Turkish Airlines"]   # same exclusion as flight-bot
